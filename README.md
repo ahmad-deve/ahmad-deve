@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**ahmad-deve/ahmad-deve** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Muhammad Ahmad.
 
-Here are some ideas to get you started:
+🎓 Software Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning Python, AI, and Machine Learning
+
+💻 Building Python projects and improving my coding skills
+
+🚀 Interested in Artificial Intelligence, Data Science, and Software Development
+
+📚 Always learning new technologies and solving problems
+
+📫 Email: [theahmad.deve@gmail.com](mailto:theahmad.deve@gmail.com)
+
+⚡ Goal: Become an AI & Machine Learning Engineer
+
+Thanks for visiting my profile!
+
